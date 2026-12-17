@@ -1,0 +1,15 @@
+#post{margin:auto;border:0;padding:0;overflow:visible;background:none;box-shadow:none;width:min(84vw,570px,90dvh);max-height:none;aspect-ratio:1.65;perspective:1300px;color:#5d3520}
+#post::backdrop{background:rgba(26,10,5,.64);backdrop-filter:blur(8px);animation:dim .85s both}
+@keyframes dim{from{background:transparent;backdrop-filter:blur(0)}}
+#read{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(88vw,540px);max-height:82dvh;padding:clamp(25px,5vw,52px);background:linear-gradient(125deg,#fffae9,#fae6bf);outline:1px solid #c19657;outline-offset:-11px;overflow:auto;box-shadow:0 22px 65px #1e080990;text-align:center}
+#read em{color:#972826;font:italic clamp(26px,6vw,44px) Georgia,serif}
+#bodytext{white-space:pre-wrap;text-align:left;overflow-wrap:anywhere;font:clamp(16px,3vw,19px)/1.95 'Kaiti SC',KaiTi,serif;margin:1em 0;color:#4d2c1d}
+#read button,#skipmail{background:none;border:none;backdrop-filter:none;color:#885134;padding:9px;font-size:14px}
+#read textarea{width:100%;font:inherit;background:#fff6;border:1px solid #c9aa7d;color:inherit}
+#post #exitmail,#post #skipmail{position:fixed;z-index:8;color:white;top:14px;right:14px;background:#200e0899;border:1px solid #ffdfac66;border-radius:32px;padding:9px 15px}
+#post #skipmail{right:auto;left:14px}
+#post{perspective:none}#mailbox{perspective:1250px}
+#post [hidden]{display:none!important}
+
+#mailbox{position:absolute;width:min(101vw,740px,109dvh);aspect-ratio:1;left:50%;top:50%;translate:-50% -50%;pointer-events:none}
+#mailview{position:absolute;inset:0;filter:drop-shadow(0 17px 18px #250c0291)}

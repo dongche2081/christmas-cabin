@@ -1,0 +1,31 @@
+圣诞快乐 · 三维室内素材
+猫咪生成器 https://github.com/ringhyacinth/Meow-Generator
+Required Notice: Copyright 2026 Simon_阿文 (Simon Lee) and Ring Hyacinth (海辛).
+PolyForm Noncommercial License 1.0.0 https://polyformproject.org/licenses/noncommercial/1.0.0/
+许可全文 meow/LICENSE.txt。个人非商业使用。适配了材质、颜色、尾尖、视线和场景互动。
+节日与食物模型 Kenney CC0 https://github.com/shorepine/kenney/tree/main/3d
+书本 Low Poly Household Items Pack, LowPolyAssets, CC0 https://github.com/druboni/find-the-cat
+家具、钟表、灯、马雕像、雕花木盘及材质 Poly Haven CC0 https://polyhaven.com/
+圣诞树与礼物 https://github.com/gCZ123123/artemis-christmas-spaceship 见 fir/ 的许可
+Three.js MIT 见 vendor/THREE-LICENSE.txt
+https://polyhaven.com/a/Lantern_01
+https://polyhaven.com/a/brass_candleholders
+https://polyhaven.com/a/brass_vase_01
+https://polyhaven.com/a/carved_wooden_plate
+https://polyhaven.com/a/fancy_picture_frame_01
+https://polyhaven.com/a/gothic_coffee_table
+https://polyhaven.com/a/horse_statue_01
+https://polyhaven.com/a/mantel_clock_01
+https://polyhaven.com/a/sofa_03
+https://polyhaven.com/a/throw_pillows_01
+https://polyhaven.com/a/wooden_bookshelf_worn
+
+Cat recordings — trimmed, high-pass filtered, level adjusted and converted to MP3. Each clip retains its source license.
+A · Dan Crosby · https://commons.wikimedia.org/wiki/File:Meow.ogg · CC BY-SA 3.0
+D · Jeanot · https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus.ogg · CC BY-SA 2.5
+E · Tobias Puderer · https://commons.wikimedia.org/wiki/File:Felis_silvestris_catus_meows.ogg · CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/2.5/
+Music: Silent Night, O Tannenbaum, Deck the Halls. Instrumental arrangements made for this cabin with FluidSynth and TimGM6mb.
+We Wish You a Merry Christmas — traditional tune, instrumental arrangement for this cabin with FluidSynth and TimGM6mb. Three original synthesized friction samples.
+Jingle Bells, Joy to the World, O Come, All Ye Faithful — new instrumental arrangements for the cabin, rendered with FluidSynth and TimGM6mb.

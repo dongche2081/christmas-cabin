@@ -1,0 +1,87 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>圣诞快乐</title><meta property="og:title" content="圣诞快乐">
+<link rel="stylesheet" href="kindle.css?v=40"><link rel="stylesheet" href="treats.css?v=8"><style>
+*{box-sizing:border-box}body{margin:0;background:#1b0e07;color:#fff3d9;font:15px system-ui;overflow:hidden}#view,canvas{position:fixed;inset:0;touch-action:none;width:100%;height:100%}#markers{position:fixed;inset:0;pointer-events:none}#markers button{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;white-space:nowrap;font-size:13px;padding:6px 10px}button,a,label{color:inherit;background:#24140cbb;border:1px solid #f9d8a762;padding:10px 16px;border-radius:25px;font:14px system-ui;text-decoration:none;cursor:pointer;backdrop-filter:blur(12px)}button:hover,a:hover,label:hover{background:#653e22}.hit{position:absolute;transform:translate(-50%,-50%);border:none;padding:0;background:none!important;backdrop-filter:none}.hit:focus-visible,.hit:hover,.tips .hit{outline:1px solid #fff2bd80;box-shadow:0 0 23px #ffce5c77}.hit:after{content:attr(aria-label);position:absolute;top:5%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;background:#2d160be0;border:1px solid #ffdca888;border-radius:24px;padding:5px 10px;opacity:0;transition:.2s;pointer-events:none}.tips .hit:after,.hit:hover:after,.hit:focus-visible:after{opacity:1}header,footer{position:fixed;left:0;right:0;display:flex;gap:8px;padding:18px;pointer-events:none;align-items:center}header{top:0;background:linear-gradient(#130a066e,transparent)}footer{bottom:0;justify-content:center;background:linear-gradient(transparent,#130a0699)}header>*,footer>*{pointer-events:auto}header a:first-child{margin-right:auto}#msg{position:fixed;top:12%;left:50%;transform:translateX(-50%);background:#2a180ee0;padding:10px 19px;border-radius:30px;pointer-events:none;text-align:center;max-width:90vw;width:max-content}#heat{accent-color:#ffbf60;width:110px}footer label{display:flex;align-items:center;gap:8px}dialog{width:min(390px,93vw);border:0;border-radius:6px;padding:24px;color:#4b2c19;background:#fff4de;box-shadow:0 20px 100px #100600a8;font:17px/1.8 Georgia,serif}dialog::backdrop{background:#180c0699;backdrop-filter:blur(5px)}dialog button,dialog label{background:#613922;color:#fff5db;display:inline-block;margin:4px 4px 0 0}#close{position:absolute;top:6px;right:4px;padding:6px 11px}h2{font-weight:400;margin:12px 0;font-size:24px}#pic{aspect-ratio:4/3;background:url(hearth.webp) center/cover}textarea{font:inherit;width:100%;resize:vertical;color:inherit;border:1px solid #c7945e;padding:10px;background:#fffaef}#words{white-space:pre-wrap;overflow-wrap:anywhere}.snap{position:absolute;pointer-events:none;object-fit:cover;transform:translate(-50%,-50%) rotate(var(--angle));width:3.3%;height:6.2%}small{display:block;font:13px/1.5 system-ui;margin-top:12px}#fire{touch-action:none} @media(max-width:700px){header,footer{padding:10px;gap:4px}button,a,label{font-size:13px;padding:9px 11px}#heat{width:72px}footer{flex-wrap:wrap;padding-bottom:max(14px,env(safe-area-inset-bottom))}}@media(min-aspect-ratio:19/10){#scene{width:100vw}}
+@media(max-width:480px){footer label{position:absolute;bottom:62px}#msg{top:10%}}#loading{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 65%,#62371b,#21140d);letter-spacing:4px;font-size:16px;color:#ffdc9e;transition:opacity .6s;pointer-events:none}.ready #loading{opacity:0}@media(max-width:760px){footer{flex-wrap:wrap;justify-content:center;gap:4px}footer button{padding:7px 9px}}@media(max-width:960px){footer{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;padding:7px}footer button{font-size:12px;padding:7px 9px}}header,footer{transition:opacity .65s}.threshold :is(header,footer,#loading){opacity:0!important;pointer-events:none}
+#world,button{-webkit-tap-highlight-color:transparent}
+
+#winterbar:not([hidden]){position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:max-content;max-width:95vw;display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;background:#261409db;border:1px solid #f5d89969;border-radius:23px;padding:8px;box-shadow:0 8px 30px #18070055;backdrop-filter:blur(14px)}
+#winterbar span{padding:0 12px;font-variant-numeric:tabular-nums}
+#winterbar button[aria-pressed=true],#sip,#back{color:#43220e;background:#ffe3a8}
+.playing :is(header,footer){display:none}
+@media(max-width:1250px){footer{flex-wrap:wrap;gap:4px;padding:8px}footer button{padding:7px 10px}}
+@media(max-width:680px){footer label{position:static}footer{padding-bottom:max(10px,env(safe-area-inset-bottom))}footer button,#winterbar button{padding:7px 9px;font-size:12px}#msg{top:16%;font-size:13px}header{padding:8px}header button,header a{padding:8px;font-size:12px}}
+
+.dressing :is(header,footer){display:none}
+#garland:not([hidden]){z-index:5;display:flex;gap:7px;align-items:center;justify-content:center;position:fixed;left:0;right:0;bottom:max(14px,env(safe-area-inset-bottom));pointer-events:none;flex-wrap:wrap}
+#garland button{pointer-events:auto;padding:10px 13px}
+#garland [hidden]{display:none}#garland small{background:#412010;color:white;padding:5px}
+#dressDone{background:#ffdfa1;color:#381806}
+#pic{background-repeat:no-repeat;background-color:#281911}
+dialog:first-of-type{max-height:92dvh;border-radius:16px}
+dialog:first-of-type small{font-size:12px;color:#8b6a4a}
+@media(max-width:500px){footer button{padding:6px 8px}#garland button{font-size:13px;padding:9px 11px}}
+
+#thumbnails{flex-basis:100%;display:flex;justify-content:safe center;gap:9px;overflow-x:auto;pointer-events:auto;scrollbar-width:none;padding:3px 10px}
+#thumbnails:empty{display:none}
+#garland #thumbnails button{border:3px solid #fff0d1;border-bottom-width:7px;border-radius:3px;flex:0 0 42px;height:46px;padding:0;background-repeat:no-repeat;box-shadow:0 3px 10px #0008}
+.albumPicker{display:inline-flex;position:relative;align-items:center;justify-content:center;overflow:hidden;vertical-align:middle;isolation:isolate;pointer-events:auto;min-height:42px}
+.albumPicker input[type=file]{position:absolute;inset:0;display:block;opacity:0;width:100%;height:100%;margin:0;padding:0;cursor:pointer;font-size:16px;z-index:2;pointer-events:auto}
+.albumPicker:focus-within{outline:2px solid #da973e}
+#actions .albumPicker,#garland .albumPicker{color:#381806;background:#ffdfa1;font-weight:600}
+#actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px}
+#actions small{width:100%;text-align:center}
+#actions button,#actions label{font-size:13px;padding:9px 11px}
+#garland{row-gap:9px}
+@media(max-width:500px),(max-height:550px){#garland .albumPicker{padding:7px 10px;font-size:13px;min-height:36px}#garland #thumbnails button{flex-basis:32px;height:35px}#garland:not([hidden]){bottom:6px}#garland{gap:4px}}
+@media(max-height:560px){#pic{height:34dvh;aspect-ratio:auto}#garland #thumbnails{position:absolute;left:8px;bottom:8px;width:52px;max-height:57vh;flex-flow:column;overflow-y:auto}}
+body:not(.ready) #loading{pointer-events:auto;z-index:30}
+body:not(.ready) :is(header,footer,#garland){visibility:hidden}
+#retryCabin[hidden]{display:none}
+header{flex-wrap:wrap}
+#home,button[data-panorama]{min-height:40px;white-space:nowrap}
+dialog .photoHome,.paperClue button[data-panorama],#photoZoom button.photoHome{color:#ffebc6;background:#382114ed;font:14px system-ui;border:1px solid #e4c49588;padding:9px 14px}
+#photoZoom button.photoHome{left:14px;right:auto}
+dialog .photoHome{margin:0 0 8px}
+.paperClue button[data-panorama]{margin:4px 0 9px}
+@media(max-width:420px){header{gap:4px}header button,header a{padding:8px 6px}}
+@media(max-height:420px){#treat .sugar{width:min(68vw,46dvh)}#treat .choices{margin-top:4px}}
+#wrappedSweet{margin:auto;max-width:none;max-height:none;width:min(96vw,120dvh,670px);padding:0;overflow:visible;background:none;box-shadow:none;color:#fff3d2}
+#wrappedSweet::backdrop{background:radial-gradient(ellipse,#3f2119aa,#140803ec);backdrop-filter:blur(4px)}
+#wrappedSweet canvas{display:block;position:static;width:100%;aspect-ratio:100/63;height:auto;filter:drop-shadow(0 10px 16px #17040187);cursor:grab;touch-action:none}
+#wrappedSweet div{display:flex;gap:12px;justify-content:center;padding-top:10px}
+#wrappedSweet button{margin:0;min-height:44px}
+#wrappedSweet .unwrap{background:#ffdfa1;color:#48220d}
+</style><link rel="stylesheet" href="photos.css?v=43">
+<div id="view"><canvas id="world"></canvas><div id="markers" hidden></div></div>
+<header><a href="index.html">水晶球</a><button id="home">返回全景</button><button id="mood" aria-label="切换室内灯光">灯光 D</button><button id="hint">找彩蛋</button><button id="pause">暂停</button><button id="audio">开声音</button></header>
+<style>
+.listening :is(footer,header,#markers){display:none!important}
+#phonobar:not([hidden]){display:flex;align-items:center;justify-content:center;gap:6px;flex-wrap:wrap;position:fixed;bottom:max(13px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);background:#241409ed;padding:8px 13px;border:1px solid #ecc88366;border-radius:22px;width:max-content;max-width:94vw;box-sizing:border-box;z-index:14}
+#phonobar output{color:#ffdfa0;padding:0 9px;font-size:15px}
+#phonobar button{font-size:14px;padding:9px 12px}
+#musicDock:not([hidden]){position:fixed;z-index:24;left:max(12px,env(safe-area-inset-left));bottom:max(14px,env(safe-area-inset-bottom));display:flex;gap:8px;align-items:center;background:#201813de;padding:2px 12px 2px 3px;border:1px solid #eed8ac66;border-radius:26px}
+body:not(.ready) #musicDock,.threshold #musicDock{visibility:hidden}
+#musicDock #earlyPlayer{font-size:14px;padding:0 10px;height:44px;color:#ffe6bd;background:transparent;border:none;box-shadow:none;margin:0;touch-action:manipulation}
+.kindling #phonobar:not([hidden]){z-index:25}
+#phonobar input,#musicDock input{width:clamp(88px,28vw,145px);height:44px;margin:0;accent-color:#efb866;touch-action:none;cursor:pointer}
+#musicDock span,#phonobar .percent{font:13px system-ui;color:#ffdfa0;min-width:36px;font-variant-numeric:tabular-nums}
+#phonobar [data-toggle]{background:#ffe6b1;color:#461f0b}
+</style>
+<nav id="phonobar" hidden aria-label="留声机"><output aria-live="polite"></output><button data-prev>上一首</button><button data-toggle>播放</button><button data-next>下一首</button><input type="range" min="0" max="100" value="22" aria-label="音乐音量"><span class="percent"></span><button data-panorama>返回全景</button></nav>
+<footer><button id="vaultBtn" disabled>密码箱</button><button id="layout">布置</button><button id="vista">窗景</button><button id="cocoa">热可可</button><button data-x="wreath">花环</button><button id="decorate">装饰圣诞树</button><button data-x="fire">炉边</button><button data-x="cat">浅色猫</button><button data-x="sofa">金色猫</button><button data-x="phono">留声机</button><button data-x="table">俯瞰茶几</button><button data-x="cookies">饼干</button><button data-x="stockings">圣诞袜</button><label>炉火<input id="heat" type="range" min="0" max="100" value="58"></label></footer>
+<nav hidden id="garland"><div id="thumbnails"></div><button id="morePhoto">＋ 添加照片</button><button id="putDown">取下彩球</button><button id="dressDone">返回全景</button><small hidden id="storage">当前浏览器无法保存</small></nav><nav hidden id="winterbar"></nav><div id="msg" hidden role="status"></div>
+<dialog><button id="close" aria-label="关闭">×</button><button class="photoHome" data-panorama>返回全景</button><div id="pic"></div><h2></h2><p id="words"></p><div id="actions"></div></dialog>
+<link rel="stylesheet" href="mail.css?v=fir5">
+<dialog id="post" aria-label="圣诞信">
+<button id="exitmail" data-panorama>返回全景</button><button id="skipmail">直接读信</button>
+<div id="mailbox"><canvas id="mailview" aria-label="雪花火漆信封"></canvas></div><section id="read" hidden><em>Merry Christmas</em><div aria-hidden="true">·　❄　·</div><div id="bodytext"></div><button id="again">重新拆信</button><button id="write">改写文字</button><small hidden id="temporary">本次页面有效，刷新后恢复。</small></section></dialog>
+<div id="loading"><div style="text-align:center"><span id="cabinText">正在准备小屋</span><br><progress id="cabinMeter" aria-label="小屋加载进度" value="0" max="100" style="accent-color:#ffce76;width:min(260px,68vw);height:9px;margin-top:15px"></progress><br><button hidden id="retryCabin" onclick="location.reload()">重新加载</button></div></div>
+<script>
+window.cabinFailure=()=>{
+ if(document.body.classList.contains('ready'))return
+ document.getElementById('cabinText').textContent='部分资源未载入，请重试'
+ document.getElementById('retryCabin').hidden=false
+ if(parent!==window)parent.postMessage('cabin-error',location.origin)
+}
+</script>
+<script onerror="cabinFailure()" type=module src="inside.js?v=advent52"></script></html>

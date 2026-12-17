@@ -1,0 +1,28 @@
+.kindling :is(header,footer,#markers){visibility:hidden;pointer-events:none}
+#kindle{position:fixed;inset:0;z-index:18;touch-action:none;user-select:none;-webkit-user-select:none}
+#kindle [hidden],#kindle[hidden]{display:none!important}
+#dusk{position:absolute;inset:0;pointer-events:none;background:#080c1ee3}
+#kindle button{position:absolute;transform:translate(-50%,-50%);margin:0}
+#kindle #spark,#kindle #discover,#kindle #target{display:grid;place-items:center;background:none;border:0;width:clamp(74px,16vh,135px);height:clamp(72px,13vh,115px);box-shadow:none;color:#ffdd84;padding:0;backdrop-filter:none;font-size:clamp(21px,4.5vh,54px);text-shadow:0 0 9px #ffbc46,0 0 26px #ff972e;animation:glint 2.2s ease-in-out infinite}
+#discover:after,#target:after{content:'';width:14px;height:14px;border:1px solid #ffde95;border-radius:50%;box-shadow:0 0 16px #ffc052;animation:beckon 2s infinite}
+#target{position:absolute;transform:translate(-50%,-50%);pointer-events:none}
+#target:after{width:40px;height:30px}
+#kindle #again{top:8%;right:3%;transform:translateY(-40%);font-size:13px}
+#kindle #action{left:50%;top:89%;width:max-content;font-size:15px;letter-spacing:.1em;color:#ffe6b2;background:#1b0e07cf;border:1px solid #e1b87766}
+@keyframes glint{0%,100%{opacity:.53}50%{opacity:1}}
+@keyframes beckon{from{scale:.6;opacity:1}to{scale:2.5;opacity:0}}
+@media(prefers-reduced-motion:reduce){#kindle *{animation:none!important}}
+#kindle #action{border:none;box-shadow:none;background:transparent;color:#ffebc6;text-shadow:0 1px 5px #120703,0 2px 14px #100702;letter-spacing:.16em;font-weight:400;backdrop-filter:none}
+#kindle #action:before,#kindle #action:after{content:'';display:inline-block;width:25px;height:1px;margin:0 12px 5px;background:linear-gradient(90deg,transparent,#ebc286)}
+#kindle #action:after{transform:scaleX(-1)}
+#kindle #target:after{display:block;border:none;width:clamp(60px,13vh,120px);height:clamp(45px,10vh,90px);border-radius:50% 50% 28% 28%;background:radial-gradient(ellipse,#ffcd745c,#ff9a311c 56%,transparent 72%);animation:hearthPulse 1.7s ease-in-out infinite;box-shadow:none}
+@keyframes hearthPulse{0%,100%{opacity:.36;scale:.87}50%{opacity:1;scale:1.13}}
+#kindle #action{max-width:98vw;font-size:clamp(12px,2.5vh,16px);letter-spacing:.08em;pointer-events:none}
+#kindle #spark,#kindle #discover{animation:none;box-shadow:none;background:transparent;text-shadow:none;-webkit-tap-highlight-color:transparent}
+#kindle #discover:not([hidden]){animation:findMatch .65s .16s ease-out both;overflow:visible;touch-action:manipulation}
+#kindle #discover span{position:absolute;bottom:calc(50% + clamp(31px,5.8vh,65px));left:50%;transform:translateX(-50%);width:max-content;padding:7px 14px;border-radius:20px;border:1px solid #f6ca8266;color:#ffedc9;background:#27140ae6;font:500 clamp(13px,1.85vh,16px)/1.45 system-ui;letter-spacing:.06em;box-shadow:0 3px 14px #16070055}
+#kindle #discover span:after{content:'';position:absolute;left:50%;bottom:-8px;width:8px;height:8px;border-right:1.5px solid #ffdfa5;border-bottom:1.5px solid #ffdfa5;transform:translateX(-50%) rotate(45deg);filter:drop-shadow(0 1px 2px #351700)}
+#kindle #discover:after{width:98%;height:53%;pointer-events:none;border:0;background:radial-gradient(ellipse,#ffce7110 24%,#ffbc534c 46%,transparent 72%);animation:findGlow 2.6s ease-in-out infinite;box-shadow:none;transform:rotate(-6deg)}
+@keyframes findMatch{from{opacity:0}to{opacity:1}}
+@keyframes findGlow{0%,100%{opacity:.58;scale:.94}50%{opacity:1;scale:1.12}}
+@media(prefers-reduced-motion:reduce){#kindle #discover:after{animation:none}}

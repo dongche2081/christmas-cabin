@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>圣诞快乐</title><meta property="og:title" content="圣诞快乐">
+<link rel="stylesheet" href="advent.css?v=8"><style>
+*{box-sizing:border-box}body{margin:0;background:#101827;color:#fff1d1;overflow:hidden;font:15px system-ui}canvas{display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}header,footer,aside{position:fixed;display:flex;align-items:center;gap:10px}header{left:4vw;top:4vh;font:20px Georgia,serif;letter-spacing:.15em;text-shadow:0 2px 10px #000}header i{color:#ffda96;font-size:32px}aside{right:4vw;top:4vh}button,a{cursor:pointer;color:inherit;border:1px solid #ffdfa459;border-radius:30px;font:14px system-ui;background:#15161cb5;padding:11px 18px;backdrop-filter:blur(10px);text-decoration:none}button:hover,a:hover{background:#654729}footer{left:0;right:0;bottom:max(3vh,env(safe-area-inset-bottom));justify-content:center;flex-wrap:wrap}p{margin:0;width:100%;text-align:center;font-size:13px;letter-spacing:.08em;text-shadow:0 1px 5px #000}a{background:linear-gradient(120deg,#ffedc5,#e4ad65);color:#3b230c;padding:12px 26px;letter-spacing:.12em}a:hover{background:#fff0cb}#notice{position:fixed;top:12%;width:100%;pointer-events:none;opacity:0;transition:.3s}body{transition:opacity .55s}body.go{opacity:0}@media(max-width:640px){header{font-size:16px;letter-spacing:.04em;gap:4px}aside{gap:5px}button{padding:9px 13px}header,aside{top:3vh}footer{bottom:6vh}p{font-size:12px}}@media(max-height:530px){footer{bottom:2vh}footer p{display:none}}
+@media(max-width:540px){footer{gap:5px}footer button,footer a{padding:10px 8px;font-size:12px}header{font-size:13px}}footer p{width:auto;flex-basis:100%;text-shadow:0 1px 3px black,0 0 4px black}header{background:#0c142967;border-radius:30px;padding:0 12px}body:has(#detail:focus) header{opacity:.8}[hidden]{display:none!important}
+iframe,#world{position:fixed;inset:0;width:100%;height:100%;border:0}
+iframe{background:#20120c}#world{z-index:1}#frost{z-index:2;position:fixed;touch-action:none;user-select:none;cursor:crosshair;transition:opacity .85s,filter .8s}
+header,aside,footer,#notice{z-index:3;transition:opacity .45s}
+body.entering :is(header,aside,footer){opacity:0;pointer-events:none}
+#hint{font-size:16px;letter-spacing:.16em;color:#ffedc9;line-height:1.7}
+#hint svg{display:block;margin:0 auto 8px;animation:trace 2.6s ease-in-out infinite}
+@keyframes trace{0%,100%{transform:translateX(-23px) rotate(-9deg)}50%{transform:translateX(23px) rotate(10deg)}}
+#light{padding:13px 28px;background:linear-gradient(120deg,#fff0c5,#ecaf65);color:#402610;font-weight:600;box-shadow:0 0 26px #ffbb5055;letter-spacing:.08em}
+#skip{font-size:12px;border:0;background:transparent;opacity:.84;text-decoration:underline;text-underline-offset:4px}
+#notice{top:auto;bottom:7%;color:#ffe9b7}
+footer{bottom:max(3.2vh,env(safe-area-inset-bottom));padding:0 8px}
+@media(max-width:540px){#light{padding:12px 16px}#hint{font-size:14px}footer{bottom:7vh}#intro{top:4.5vh}}
+@media(max-height:540px){#hint svg,footer p:not(#hint){display:none}#hint{display:block;font-size:13px}footer{bottom:2vh}}
+@media(prefers-reduced-motion:reduce){#hint svg{animation:none}}
+#route{position:fixed;z-index:15;left:50%;bottom:max(6vh,env(safe-area-inset-bottom));transform:translateX(-50%);padding:13px 22px;border:1px solid #ffe1aa55;border-radius:18px;color:#ffe6bf;text-align:center;background:#20150fec;width:min(78vw,310px);font-size:14px;pointer-events:auto}
+#route progress{display:block;width:100%;height:9px;margin:8px auto 0;accent-color:#ebbc75}
+#route a{display:block;color:#ffe2ad;margin:8px auto}
+#route a[hidden]{display:none}
+#direct{color:#ffe6be;text-decoration:none;font-size:13px;padding:9px 13px;border:1px solid #ffe1ae60;border-radius:25px;background:#2117119c}
+</style>
+<iframe id="room" title="炉边的平安夜" hidden></iframe>
+<canvas id="world" aria-label="雪夜水晶球"></canvas>
+<canvas id="frost" width="768" height="768" aria-label="在水晶球上滑动，擦开雪雾"></canvas>
+<header id="intro"><i>✧</i>圣诞快乐</header>
+<aside><button id="skip">轻轻吹散</button><button id="weather" hidden>轻雪 ❄</button><button id="reset" hidden>复位</button></aside>
+<div id="route" hidden role="status"><span>正在准备小屋</span><progress aria-label="进屋进度" max="100" value="0"></progress><a hidden href="cabin.html">重新加载</a></div>
+<footer>
+<p id="hint"><svg width="38" height="38" viewBox="0 0 40 40" stroke="currentColor" fill="none" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><circle cx="16" cy="10" r="8" opacity=".5"/><path d="M14 23V10a2.5 2.5 0 015 0v9-2a2.5 2.5 0 015 0v3a2.5 2.5 0 015 0v2a2.5 2.5 0 015 1v4q0 5-4 10H16L7 26c-2-4 1-7 7-1Z"/></svg>用手指擦开水晶球上的雪雾</p>
+<button id="detail" hidden>近看木屋</button><button id="light" hidden>✧　点亮灯光</button><button id="shake" hidden>摇一摇</button><p id="help" hidden>拖动旋转 · 双指缩放 · 点亮灯光寻找钥匙</p></footer><p id="notice" role="status"></p>
+<script type="module" src="globe.js?v=advent52"></script></html>

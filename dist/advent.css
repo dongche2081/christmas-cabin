@@ -1,0 +1,21 @@
+#carol,#guide,#socket,#treasure{position:fixed;z-index:7;touch-action:none}
+#carol{left:3vw;bottom:3vh;font-size:12px;background:#111927bd;padding:9px 12px}
+#carol.indoors{bottom:auto;top:78px;left:16px}
+#guide{left:50%;bottom:max(5vh,18px);transform:translateX(-50%);width:min(94vw,480px);text-align:center;pointer-events:none;letter-spacing:.06em;color:#fff0cb;font-size:clamp(13px,2vw,16px);text-shadow:0 2px 5px #000}
+#guide div{display:table;margin:auto;padding:9px 15px;border-radius:22px;background:#140f16bd}
+#act{display:block;margin:12px auto 0;color:#4b2513;background:linear-gradient(#fff1cc,#e9af63);font-weight:600;pointer-events:auto}
+#treasure{width:clamp(100px,15vmin,148px);transform-origin:92% 50%;background:none;border:0;padding:0;cursor:grab;filter:drop-shadow(1px 3px 3px #210d02a6) drop-shadow(0 0 12px #ffd06eab);z-index:9;backdrop-filter:none}
+#treasure canvas,#treasure img{display:block;width:100%;height:auto;pointer-events:none;aspect-ratio:2.5}
+#socket{transform:translate(-50%,-50%);background:none;backdrop-filter:none;border:none;box-shadow:none;width:clamp(48px,6vmin,70px);aspect-ratio:1;border-radius:50%;padding:0}
+#socket::after{content:"";display:block;position:absolute;inset:0;border:1px solid #ffe59c8c;border-radius:50%;box-shadow:0 0 12px #ffbf5c88;animation:beacon 1.8s infinite}
+@keyframes beacon{from{transform:scale(.8);opacity:1}to{transform:scale(1.5);opacity:0}}
+#socket.near::after{box-shadow:0 0 24px 8px #ffcf6699}
+#socket.fitted::after{display:none}
+#treasure{width:clamp(154px,25vmin,263px);border-radius:0;box-shadow:none;touch-action:none}
+@media(max-width:720px){#carol:not(.indoors){bottom:auto;top:12vh}#carol.indoors{top:65px;font-size:11px}}
+.turning #hunt{position:fixed;inset:0;z-index:6;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;-webkit-tap-highlight-color:transparent}
+.turning #hunt:active{cursor:grabbing}
+.turning #treasure,.turning #socket{pointer-events:none}
+#twistRing{position:fixed;z-index:8;width:clamp(105px,17vmin,170px);transform:translate(-50%,-50%);pointer-events:none}
+#twistRing svg{display:block;fill:none;stroke-linecap:round;stroke-width:1.8;filter:drop-shadow(0 1px 3px #4a2109)}
+#turnProgress{transform-origin:center}
