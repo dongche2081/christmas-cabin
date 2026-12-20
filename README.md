@@ -1,10 +1,10 @@
-# 圣诞小屋 · Christmas Cabin
+# 圣诞小屋 · Christmas Cabin · R123
 
-**[在线体验](https://christmas-cabin-v50.inquisitivechina64.chatgpt.site/)　·　[下载完整源码 ZIP](https://github.com/dongche2081/christmas-cabin/archive/refs/heads/main.zip)　·　[素材与署名](dist/credits.txt)**
+**[在线体验](https://snowfall-two-cats-1216.inquisitivechina64.chatgpt.site/)　·　[下载完整源码 ZIP](https://github.com/dongche2081/christmas-cabin/archive/refs/heads/R123.zip)　·　[素材与署名](dist/credits.txt)**
 
 ![圣诞小屋场景插画，壁炉旁的两只猫与挂满相片的圣诞树](dist/hearth.webp)
 
-*V50 公开版场景插画。进入网页后可以亲手转动水晶球，探索三维小屋。*
+*R123（V50）场景插画。进入网页后可以亲手转动水晶球，探索三维小屋。*
 
 ## 从一场雪开始
 
@@ -19,7 +19,7 @@
 | 圣诞树 | 点照片换上自己的回忆。照片只保存在当前浏览器，不会随链接分享 |
 | 窗边、圣诞袜和密码箱 | 找齐四个数字，按箱子上的图案顺序排列 |
 
-手机建议横屏，电脑可以用鼠标拖动。首次打开需要加载模型和音乐，建议使用稳定的网络和支持 WebGL 2 的浏览器。
+建议优先在电脑浏览器体验。部分荣耀平板曾出现整机卡死，需要强制重启，暂不建议在这些设备上打开。手机建议横屏，电脑可以用鼠标拖动。首次打开需要加载模型和音乐，建议使用稳定的网络和支持 WebGL 2 的浏览器。
 
 ## 在电脑上运行
 
